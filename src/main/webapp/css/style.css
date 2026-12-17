@@ -1,0 +1,140 @@
+
+/* General Page Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #B3DDFA !important;
+    margin: 0;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #174A75;
+    margin-bottom: 15px;
+}
+
+/* Header and Navigation */
+header, .navbar {
+    background-color: #B9DDF5;
+    padding: 20px;
+    color: #174A75;
+}
+
+nav a, header a {
+    color: #174A75;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover, header a:hover {
+    color: #0875C1;
+}
+
+/* Cards and Content Sections */
+.card, .content, .form-container, .table-container {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(23, 74, 117, 0.10);
+}
+
+/* Forms */
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #B9DDF5;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #FFFFFF;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2588CC;
+}
+
+/* Buttons */
+button, .btn {
+    background-color: #2588CC;
+    color: #FFFFFF;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+button:hover, .btn:hover {
+    background-color: #176BA8;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #B9DDF5;
+    color: #174A75;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #D5EAF8;
+}
+
+tr:hover {
+    background-color: #F2F9FF;
+}
+
+/* Links */
+a {
+    color: #176BA8;
+}
+
+a:hover {
+    color: #0B4F80;
+}
+
+/* Messages */
+.error {
+    color: #D62828;
+    margin: 10px 0;
+}
+
+.success {
+    color: #218838;
+    margin: 10px 0;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
